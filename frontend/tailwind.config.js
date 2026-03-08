@@ -19,6 +19,8 @@ module.exports = {
         cream: '#f5f0e8',
         espresso: '#2c1a0e',
         gold: '#c8813a',
+        velvet: '#6b2d6b',
+        velvetLight: '#7b3f8c',
         latte: '#e8ddd0',
         textMain: '#1a1008',
         background: 'hsl(var(--background))',

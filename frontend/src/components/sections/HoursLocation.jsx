@@ -22,7 +22,7 @@ export const HoursLocation = () => {
             transition={{ duration: 0.6 }}
             data-testid="hours-column"
           >
-            <span className="font-mono text-xs tracking-[0.3em] uppercase text-gold mb-8 block">
+            <span className="font-mono text-xs tracking-[0.3em] uppercase text-velvet mb-8 block">
               Hours
             </span>
 
@@ -71,7 +71,7 @@ export const HoursLocation = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             data-testid="location-column"
           >
-            <span className="font-mono text-xs tracking-[0.3em] uppercase text-gold mb-8 block">
+            <span className="font-mono text-xs tracking-[0.3em] uppercase text-velvet mb-8 block">
               Location
             </span>
 

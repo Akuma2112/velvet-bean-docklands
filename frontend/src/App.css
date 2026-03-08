@@ -39,18 +39,18 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #c8813a;
+  background: #6b2d6b;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #2c1a0e;
+  background: #7b3f8c;
 }
 
 /* Firefox scrollbar */
 * {
   scrollbar-width: thin;
-  scrollbar-color: #c8813a #f5f0e8;
+  scrollbar-color: #6b2d6b #f5f0e8;
 }
 
 /* Focus states */

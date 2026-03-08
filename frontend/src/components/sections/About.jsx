@@ -22,7 +22,7 @@ export const About = () => {
           initial={{ opacity: 0, x: -20 }}
           animate={isInView ? { opacity: 1, x: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="font-mono text-xs tracking-[0.3em] uppercase text-gold mb-8 block"
+          className="font-mono text-xs tracking-[0.3em] uppercase text-velvet mb-8 block"
           data-testid="about-label"
         >
           Our Corner of the City

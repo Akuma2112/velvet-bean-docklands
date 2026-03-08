@@ -42,7 +42,7 @@ export const MenuHighlights = () => {
           initial={{ opacity: 0, x: -20 }}
           animate={isInView ? { opacity: 1, x: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="font-mono text-xs tracking-[0.3em] uppercase text-gold mb-4 block"
+          className="font-mono text-xs tracking-[0.3em] uppercase text-velvetLight mb-4 block"
           data-testid="menu-label"
         >
           What We Do

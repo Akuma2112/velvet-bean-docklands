@@ -41,10 +41,18 @@ export const Hero = () => {
           transition={{ duration: 0.8, ease: 'easeOut' }}
         >
           <h1 
-            className="font-serif text-espresso text-6xl sm:text-7xl lg:text-8xl font-semibold tracking-tight leading-none"
+            className="font-serif text-6xl sm:text-7xl lg:text-8xl font-semibold tracking-tight leading-none"
             data-testid="hero-title"
           >
-            VELVET BEAN
+            <span 
+              className="text-velvet"
+              style={{
+                textShadow: '0 0 20px rgba(107, 45, 107, 0.4), 0 0 40px rgba(107, 45, 107, 0.2)'
+              }}
+            >
+              VELVET
+            </span>
+            <span className="text-espresso"> BEAN</span>
           </h1>
         </motion.div>
 

@@ -65,7 +65,7 @@ export const Reviews = () => {
           initial={{ opacity: 0, x: -20 }}
           animate={isInView ? { opacity: 1, x: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="font-mono text-xs tracking-[0.3em] uppercase text-gold mb-4 block"
+          className="font-mono text-xs tracking-[0.3em] uppercase text-velvet mb-4 block"
           data-testid="reviews-label"
         >
           What People Say
@@ -116,7 +116,7 @@ export const Reviews = () => {
             >
               {/* Quote mark */}
               <Quote 
-                className="w-8 h-8 text-gold/30 mb-4 transform -scale-x-100" 
+                className="w-8 h-8 text-velvet/40 mb-4 transform -scale-x-100" 
                 strokeWidth={1}
               />
               

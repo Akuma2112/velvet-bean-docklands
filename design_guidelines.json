@@ -1,0 +1,161 @@
+{
+  "project_name": "Velvet Bean Docklands",
+  "identity": {
+    "name": "Velvet Bean Docklands",
+    "tagline": "Slow down. Sip deep.",
+    "vibe": "Upscale urban café, warm, tactile, premium but approachable. Raw concrete + warm espresso tones + velvet textures.",
+    "target_audience": "Urban professionals in Docklands Melbourne (Level 7 Myer Head Office).",
+    "emotional_tone": "Warm, Sensory, Sophisticated, Relaxed"
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Cormorant Garamond",
+        "usage": "Headings, Hero Text",
+        "weights": ["400", "500", "600", "700"],
+        "fallback": "serif"
+      },
+      {
+        "family": "DM Sans",
+        "usage": "Body Text, Navigation",
+        "weights": ["400", "500", "700"],
+        "fallback": "sans-serif"
+      },
+      {
+        "family": "Space Mono",
+        "usage": "Accents, Labels, Prices, Metadata",
+        "weights": ["400", "700"],
+        "fallback": "monospace"
+      }
+    ],
+    "rules": [
+      "Headings (Cormorant Garamond) should be large and expressive (text-5xl to text-7xl for hero).",
+      "Body text (DM Sans) should have relaxed line-height (leading-relaxed).",
+      "Accent text (Space Mono) should be uppercase and tracked wide (tracking-widest) for technical contrast."
+    ]
+  },
+  "colors": {
+    "palette": {
+      "cream": "#f5f0e8",
+      "espresso": "#2c1a0e",
+      "gold": "#c8813a",
+      "latte": "#e8ddd0",
+      "text_main": "#1a1008",
+      "white": "#ffffff"
+    },
+    "tailwind_config": {
+      "colors": {
+        "background": "#f5f0e8",
+        "foreground": "#1a1008",
+        "primary": {
+          "DEFAULT": "#2c1a0e",
+          "foreground": "#f5f0e8"
+        },
+        "secondary": {
+          "DEFAULT": "#e8ddd0",
+          "foreground": "#2c1a0e"
+        },
+        "accent": {
+          "DEFAULT": "#c8813a",
+          "foreground": "#ffffff"
+        },
+        "muted": {
+          "DEFAULT": "#e8ddd0",
+          "foreground": "#2c1a0e"
+        },
+        "card": {
+          "DEFAULT": "#ffffff",
+          "foreground": "#1a1008"
+        },
+        "border": "#2c1a0e"
+      }
+    },
+    "usage_rules": [
+      "Background is primarily 'cream' (#f5f0e8).",
+      "Text is 'espresso' (#2c1a0e) or 'text_main' (#1a1008).",
+      "Buttons/CTAs use 'espresso' background with 'cream' text, or 'gold' for distinct actions.",
+      "Borders should be subtle (opacity 10-20%) using espresso color."
+    ]
+  },
+  "layout": {
+    "spacing_system": "Generous spacing. Use p-12, p-24, py-32 to create breathing room. Minimum gap-8 for grids.",
+    "container_width": "max-w-7xl",
+    "grids": {
+      "menu": "Bento Grid: Mixed span columns. Some items col-span-2, some col-span-1. Asymmetrical.",
+      "atmosphere": "Masonry or offset grid. Images should not be perfectly aligned."
+    },
+    "border_radius": "md (approx 6-8px) or zero for a sharper, rawer look. Let's go with 'rounded-sm' (2px) for a sophisticated print feel."
+  },
+  "visual_enhancers": {
+    "steam_effect": "Canvas-based particle system in the Hero section. Upward floating, fading smoke/steam particles.",
+    "custom_cursor": "A custom cursor component that follows the mouse. A small circle that expands into a 'coffee bean' shape or has a 'caramel' trail on hover.",
+    "textures": "Add a subtle noise/grain overlay (opacity 3-5%) to the entire background to mimic paper/concrete texture.",
+    "parallax": "Parallax scroll effect on images in the Atmosphere section using framer-motion useScroll.",
+    "shadows": "Soft, diffuse shadows for floating elements. shadow-lg but with low opacity color."
+  },
+  "components": {
+    "Hero": {
+      "description": "Full viewport height (h-screen). Centered text 'Velvet Bean'. Animated steam rising from the bottom or behind text. Scroll indicator at bottom.",
+      "interaction": "Text reveals with stagger. Steam reacts to mouse slightly (optional)."
+    },
+    "MenuHighlights": {
+      "description": "4 Key items presented in a grid. Not standard cards. Maybe image on left, text on right, or vertical cards with large typography.",
+      "items": ["Signature Flat White", "Almond Croissant", "Cold Brew Reserve", "Avocado Smash"]
+    },
+    "Atmosphere": {
+      "description": "Visual storytelling. A grid of 3-4 images showing the interior, details, and people.",
+      "interaction": "Parallax scrolling on images."
+    },
+    "Reviews": {
+      "description": "Horizontal scroll or simple grid. Featured Google Rating (4.6/5) with an animated counter.",
+      "interaction": "CountUp animation on the rating number."
+    },
+    "Cursor": {
+      "description": "Global custom cursor. Hide default cursor. 'Bean' shape SVG or simple circle that scales."
+    }
+  },
+  "media": {
+    "image_urls": {
+      "hero_bg": "https://images.unsplash.com/photo-1710082336769-618ecffe6e7f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBiZWFucyUyMHJvYXN0ZWQlMjB0ZXh0dXJlJTIwY2xvc2UlMjB1cHxlbnwwfHx8fDE3NzI5NTk3Njh8MA&ixlib=rb-4.1.0&q=85",
+      "atmosphere": [
+        "https://images.unsplash.com/photo-1772442363880-17ad476bdfee?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBjYWZlJTIwaW50ZXJpb3IlMjB3YXJtJTIwbGlnaHRpbmclMjBlc3ByZXNzbyUyMG1hY2hpbmV8ZW58MHx8fHwxNzcyOTU5NzU3fDA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1627043771595-65a8e5de8f5d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBjYWZlJTIwaW50ZXJpb3IlMjB3YXJtJTIwbGlnaHRpbmclMjBlc3ByZXNzbyUyMG1hY2hpbmV8ZW58MHx8fHwxNzcyOTU5NzU3fDA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1758180447681-970a25db7d98?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwxfHxsYXR0ZSUyMGFydCUyMGNvZmZlZSUyMGN1cCUyMGNsb3NlJTIwdXAlMjB3b29kZW4lMjB0YWJsZXxlbnwwfHx8fDE3NzI5NTk3NjZ8MA&ixlib=rb-4.1.0&q=85"
+      ],
+      "menu_items": [
+        "https://images.unsplash.com/photo-1729825127983-1b38d39ff13e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwyfHxsYXR0ZSUyMGFydCUyMGNvZmZlZSUyMGN1cCUyMGNsb3NlJTIwdXAlMjB3b29kZW4lMjB0YWJsZXxlbnwwfHx8fDE3NzI5NTk3NjZ8MA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1637848982056-cdb314d75722?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGNyb2lzc2FudCUyMHBhc3RyeSUyMG9uJTIwcGxhdGUlMjBjYWZlJTIwc2V0dGluZ3xlbnwwfHx8fDE3NzI5NTk3Njd8MA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1542020294014-fcc4c6cab938?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHw0fHxjb2ZmZWUlMjBiZWFucyUyMHJvYXN0ZWQlMjB0ZXh0dXJlJTIwY2xvc2UlMjB1cHxlbnwwfHx8fDE3NzI5NTk3Njh8MA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1753826366766-b2aa6daba141?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHw0fHxmcmVzaCUyMGNyb2lzc2FudCUyMHBhc3RyeSUyMG9uJTIwcGxhdGUlMjBjYWZlJTIwc2V0dGluZ3xlbnwwfHx8fDE3NzI5NTk3Njd8MA&ixlib=rb-4.1.0&q=85"
+      ]
+    },
+    "icons_library": "lucide-react"
+  },
+  "instructions_to_main_agent": [
+    "INSTALLATION: Run `yarn add framer-motion @studio-freight/lenis` immediately.",
+    "FONTS: Add `<link href='https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap' rel='stylesheet'>` to `public/index.html` head.",
+    "TAILWIND: Update `tailwind.config.js` with the specific colors provided in the palette. Ensure fonts are extended: `serif: ['Cormorant Garamond']`, `sans: ['DM Sans']`, `mono: ['Space Mono']`.",
+    "STRUCTURE: Create a `components/layout/SmoothScroll.jsx` wrapping the app with Lenis.",
+    "CURSOR: Create `components/ui/CustomCursor.jsx`. It should be fixed, pointer-events-none, and use z-50.",
+    "HERO: Create `components/sections/Hero.jsx`. Use a `<canvas>` element for the steam effect. Write a simple particle system (circles rising, fading opacity, drifting x).",
+    "REVIEWS: Use a simple number counter hook for the 4.6 rating.",
+    "ATMOSPHERE: Use `framer-motion` for parallax. e.g. `style={{ y: yRange }}`.",
+    "FOOTER: Minimalist. '1000 La Trobe St, Docklands'. Social links. 'Slow down. Sip deep.'",
+    "TESTING: Add `data-testid` to all interactive elements."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: `transition: all`. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add `.App { text-align: center; }` in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Use sonner for toasts"
+  ]
+}

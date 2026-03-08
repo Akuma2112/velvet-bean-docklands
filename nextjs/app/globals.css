@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Base ─────────────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ─── Custom cursor (non-touch only) ───────────────────────────────── */
+@media (pointer: fine) {
+  *,
+  *:hover {
+    cursor: none;
+  }
+}
+
+/* Re-enable cursor on touch devices */
+@media (pointer: coarse) {
+  *,
+  *:hover {
+    cursor: auto !important;
+  }
+}
+
+/* ─── Selection ────────────────────────────────────────────────────── */
+::selection {
+  background-color: rgba(200, 129, 58, 0.3);
+  color: #2c1a0e;
+}
+
+/* ─── Scrollbar ─────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f0e8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6b2d6b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7b3f8c;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #6b2d6b #f5f0e8;
+}
+
+/* ─── Focus ─────────────────────────────────────────────────────────── */
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #c8813a;
+  outline-offset: 2px;
+}
+
+/* ─── Transitions ───────────────────────────────────────────────────── */
+a,
+button {
+  transition: color 0.3s ease, background-color 0.3s ease,
+    border-color 0.3s ease, transform 0.3s ease;
+}
+
+/* ─── Image fade-in ─────────────────────────────────────────────────── */
+img {
+  opacity: 0;
+  animation: fadeIn 0.5s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
